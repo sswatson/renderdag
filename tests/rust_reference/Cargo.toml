@@ -1,0 +1,9 @@
+[package]
+name = "renderdag-reference"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+renderdag = { path = "/tmp/sapling-renderdag/eden/scm/lib/renderdag", package = "sapling-renderdag" }
+drawdag = { path = "/tmp/sapling-renderdag/eden/scm/lib/drawdag", package = "sapling-drawdag" }
+unicode-width = "0.1.12"
