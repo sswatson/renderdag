@@ -1,6 +1,6 @@
 [project]
 name = "renderdag"
-version = "0.1.0"
+version = "0.1.1"
 description = "Render directed acyclic graphs (DAGs) as text, ported from sapling-renderdag"
 readme = "README.md"
 license = { file = "LICENSE" }
@@ -16,7 +16,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 authors = [
-    { name = "Sam Watson", email = "sam.watson@aprioriinvestments.com" }
+    { name = "Samuel S. Watson", email = "samuel.s.watson@gmail.com" }
 ]
 requires-python = ">=3.10"
 dependencies = []
@@ -27,7 +27,5 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
-    "marimo[mcp]>=0.19.9",
-    "polars>=1.38.1",
     "pytest>=8.0",
 ]
